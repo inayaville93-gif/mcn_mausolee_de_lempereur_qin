@@ -1,0 +1,114 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+nav a:hover { color: #f36b21; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #2e2e2e;
+      color: #ffffff;
+      font-size: 20px;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 150px;
+      background: rgba(0,0,0,0.3);
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      padding: 0 40px;
+      z-index: 1000;
+    }
+
+    header img.logo {
+      height: 100px;
+    }
+
+    header img.unesco {
+      height: 100px;
+      margin-left: 30px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 100px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    nav a:hover {
+      color: #f36b21;
+    }
+
+.hero {
+min-height: 100vh;
+padding-top: 120px;
+background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+url('toit.jpg') center/cover no-repeat;
+padding-left: 60px;
+padding-right: 60px;
+}
+
+
+h1 {
+font-size: 30px;
+margin-bottom: 50px;
+margin-top: 50px;
+
+}
+
+
+.content {
+display: grid;
+grid-template-columns: 2fr 2fr;
+gap: 40px;
+align-items: start;
+}
+
+
+.map {
+background-color: #ffffff;
+border-radius: 12px;
+}
+
+
+.map img {
+width: 50%;
+}
+
+.info h2 {
+color: #f36b21;
+font-size: 20px;
+margin-bottom: 5px;
+letter-spacing: 1px;
+}
+
+
+.info p {
+font-size: 18px;
+line-height: 1.6;
+margin-bottom: 20px;
+}
+
+
+@media (max-width: 900px) {
+.content {
+grid-template-columns: 1fr;
+}
+
+
+.a {
+padding-left: 20px;
+padding-right: 20px;
+}
+}
